@@ -1,0 +1,5 @@
+# Ignore raw/large datasets
+Dataset/
+
+# Ignore partial browser downloads
+*.crdownload
